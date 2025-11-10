@@ -1,0 +1,23 @@
+### Create a new number
+POST http://localhost:8080/numbers
+Content-Type: application/json
+
+{
+  "value": 42
+}
+
+### Create another number
+POST http://localhost:8080/numbers
+Content-Type: application/json
+
+{
+  "value": 77
+}
+
+### Create another number
+POST http://localhost:8080/numbers
+Content-Type: application/json
+
+{
+  "value": 5
+}
